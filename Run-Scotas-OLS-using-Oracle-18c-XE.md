@@ -25,3 +25,11 @@ $ ./run-ols-r4.sh
 > DATABASE IS READY TO USE!
 
 If you work with Docker volumes check argument _-v "/home/data/db/xe-18c:/opt/oracle/oradata"_ and adjust them to your installation.
+
+```console
+root@pocho:~# chown 54321:54321 /home/data/db/xe-18c
+root@pocho:~# ls -ltra /home/data/db/xe-18c
+total 8
+drwxr-xr-x 11 root   root     4096 jul  2 19:29 ..
+drwxr-xr-x  2 oracle oinstall 4096 jul  2 19:29 .
+```
