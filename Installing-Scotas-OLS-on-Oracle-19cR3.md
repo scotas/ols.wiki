@@ -1,5 +1,5 @@
-We uploaded to [GitHub](https://github.com/scotas/docker-images) an official Docker build image scripts for Scotas OLS [2.0.5](https://github.com/scotas/docker-images/tree/master/ols-scripts-r5) (RDBMS 19c R3)
-This script requires Oracle 19c EE official image built using Oracle Official Scripts.
+We uploaded to [GitHub](https://github.com/scotas/docker-images) an official script for installing Scotas OLS [2.0.5](https://github.com/scotas/docker-images/tree/master/ols-scripts-r5) (RDBMS 19c R3)
+The script requires Oracle 19c EE official image built using Oracle Official Scripts.
 
 ```console
 $ docker image ls|grep oracle
