@@ -6,44 +6,47 @@ It basically start by using your own Oracle 12c Docker image and install OLS’s
 
 First check that you have the 12c image ready, for example:
 
-`[mochoa@localhost ols-12cr2]$ docker image ls|grep oracle
+```console
+[mochoa@localhost ols-12cr2]$ docker image ls|grep oracle
 oracle/database                12.2.0.1-ee                 1a870e15682d                6 weeks ago            14.8 GB
-….`
+….
+```
+
 
 then checkout our scripts from GitHub using:
 
-`[mochoa@localhost tmp]$ git clone https://github.com/scotas/docker-images.git`
-`Cloning into ‘docker-images’…`
-`remote: Counting objects: 39, done.`
-`remote: Compressing objects: 100% (28/28), done.`
-`remote: Total 39 (delta 14), reused 32 (delta 10), pack-reused 0`
-`Unpacking objects: 100% (39/39), done.`
-`Checking connectivity… done.`
-`[mochoa@localhost tmp]$ cd docker-images/ols-12cr2/`
-`[mochoa@localhost ols-12cr2]$ ./buildDockerImage.sh`
+```console
+[mochoa@localhost tmp]$ git clone https://github.com/scotas/docker-images.git
+Cloning into ‘docker-images’…
+remote: Counting objects: 39, done.
+remote: Compressing objects: 100% (28/28), done.
+remote: Total 39 (delta 14), reused 32 (delta 10), pack-reused 0
+Unpacking objects: 100% (39/39), done.
+Checking connectivity… done.
+[mochoa@localhost tmp]$ cd docker-images/ols-12cr2/
+[mochoa@localhost ols-12cr2]$ ./buildDockerImage.sh
+```
 
 .. Docker build steps here (requires internet connection)..
 
 once you have Scotas OLS image ready at your local Docker images repository you can install OLS at first startup of your Docker container using:
 
-`docker run –name <container name> \`
-`-p <host port>:1521 -p <host port>:5500 \`
-`-e ORACLE_SID=<your SID> \`
-`-e ORACLE_PDB=<your PDB name> \`
-`-e ORACLE_PWD=<your database passwords> \`
-`-e ORACLE_CHARACTERSET=<your character set> \`
-`-v [<host mount point>:]/opt/oracle/oradata \`
-`ols-official:2.0.2`
+```console
+docker run –name <container name> \
+  -p <host port>:1521 -p <host port>:5500 \
+  -e ORACLE_SID=<your SID> \
+  -e ORACLE_PDB=<your PDB name> \
+  -e ORACLE_PWD=<your database passwords> \
+  -e ORACLE_CHARACTERSET=<your character set> \
+  -v [<host mount point>:]/opt/oracle/oradata \
+  ols-official:2.0.2
+```
 
 > Important: unlike Oracle official Docker image script first run requires ORACLE_PWD argument, it doesn’t work with random generated password. During this first startup your RDBMS will create all the datafiles at <host mount point> directory and unpack and install Scotas OLS, you will see some like [this](https://github.com/scotas/docker-images/blob/master/ols-12cr2/run-ols.sh):
 
-ODCI patched
-Installing OLS…
-OLS installed see /home/oracle/install-OLS.log and /home/oracle/install-OLS.err files for details
-OLS Installed OK….
-#########################
-DATABASE IS READY TO USE!
-#########################
+> Installed OK….
+> DATABASE IS READY TO USE!
+
 
 after a successful Database creation you can start/stop the container, rm and run again without the ORACLE_PWD argument.
 
