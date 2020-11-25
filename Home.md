@@ -1,2 +1,2 @@
 Welcome to the Scotas OLS wiki!
-- Installing on 19cR3
+- [Installing on Oracle 19c R3](Installing-Scotas-OLS-on-Oracle-19cR3)
