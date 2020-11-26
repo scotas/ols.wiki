@@ -22,6 +22,13 @@ Comparison Matrix. Compare and find which is the product you need for your speci
 |Solr Query Syntax            |Yes | Yes    | No     | Yes | Extended Lucene Query Syntax with math f.   |
 |Sensitive info. over the net |No  | Yes    | No     | Yes | User sensitive information transmitted      |
 |Highlighting, faceting, etc  |Yes | Yes    | No     | Yes | Easy to use with ancillary operators        |
+|Multiple tables/columns def. |Yes | Yes    | No     | Yes | User Data Store for selecting multiples col.|
+|Complex data types           |Yes | Yes    | No     | Yes | Integer, TrieRange, GeoPoint, etc.          |
+|Parallel Indexing            |Yes | Yes    | Yes    | Yes | Multiple Oracle process indexing in parallel|
+|Rich Composite Domain Index  |Yes | Yes    | No     | N/A | Domain Index Sort, Domain Index Filter      |
+|Transactional storage        |Yes | No     | Yes    | No  | Secure commit/rollback on index storage     |
+|Auditing facilities          |Yes | No     | Yes    | No  | SAS-70 or ISO 27001 among others federal reg|
+|Row level filtering          |Yes | Yes    | Yes    | No  | SAS-70 or ISO 27001 among others federal reg|
 
 Notes:
 - OLS: Oracle® Solr/Lucene integration (Scotas)
