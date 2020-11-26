@@ -29,6 +29,11 @@ Comparison Matrix. Compare and find which is the product you need for your speci
 |Transactional storage        |Yes | No     | Yes    | No  | Secure commit/rollback on index storage     |
 |Auditing facilities          |Yes | No     | Yes    | No  | SAS-70 or ISO 27001 among others federal reg|
 |Row level filtering          |Yes | Yes    | Yes    | No  | SAS-70 or ISO 27001 among others federal reg|
+|On-line backup               |Yes | No     | Yes    | No  | Backup the inverted index storage on-line   |
+|NRT Updates/ RT deletes      |Yes | Yes    | Yes    | No  | Inserts, updates with near 0 time waits     |
+|Highlighting without storage |No  | No     | Yes    | No  | row information to return highlight text    |
+|Per index isolated storage   |Yes | No     | Yes    | No  | Each SQL index has his own index storage    |
+|Lucene/Solr version update   |No  | Yes    | N/A    | Yes | Simple upgrade Solr/Lucene version          |
 
 Notes:
 - OLS: Oracle® Solr/Lucene integration (Scotas)
