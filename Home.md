@@ -36,7 +36,7 @@ Comparison Matrix. Compare and find which is the product you need for your speci
 |Lucene/Solr version update   |No  | Yes    | N/A    | Yes | Simple upgrade Solr/Lucene version          |
 
 Notes:
-- OLS: Oracle® Solr/Lucene integration (Scotas)
-- Push: Solr Push connector (Scotas)
+- [OLS](https://github.com/scotas/ols): Oracle® Solr/Lucene integration (Scotas)
+- [Push](https://github.com/scotas/pc): Solr Push connector (Scotas)
 - Context: Oracle® ConText product (from Oracle® Database 11g Release 2)
 - Solr: Apache Solr stand-alone
