@@ -1,4 +1,4 @@
-We uploaded to [GitHub](https://github.com/scotas/docker-images) an official install scripts for Scotas OLS [2.0.4](https://github.com/scotas/docker-images/tree/master/ols-scripts-r4) (RDBMS 18c R4)
+We uploaded to [GitHub](https://github.com/scotas/docker-images) an official install scripts for Scotas OLS [2.0.5](https://github.com/scotas/docker-images/tree/master/ols-scripts-xe) (RDBMS 18c XE)
 The script requires Oracle 18c XE official image built using Oracle Official Scripts.
 
 ```console
@@ -19,7 +19,7 @@ Checking connectivity… done.
 $ cd docker-images
 $ ./run-ols-xe.sh
 ```
-**Important**: unlike Oracle official Docker image script first run requires ORACLE_PWD argument, it doesn’t work with random generated password. During this first startup your RDBMS will create all the datafiles at <host mount point> directory and unpack and install Scotas OLS, you will see some like this:
+**Important**: unlike Oracle official Docker image the script first run requires _**ORACLE_PWD**_ argument, it doesn’t work with random generated password. During this first startup your RDBMS will create all the datafiles at <host mount point> directory and unpack and install Scotas OLS, you will see some like this:
 > OLS Installed OK….
 
 > DATABASE IS READY TO USE!
