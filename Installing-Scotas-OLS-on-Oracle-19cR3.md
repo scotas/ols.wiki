@@ -19,7 +19,7 @@ Checking connectivity… done.
 $ cd docker-images
 $ ./run-ols-r5.sh
 ```
-**Important**: unlike Oracle official Docker image script first run requires ORACLE_PWD argument, it doesn’t work with random generated password. During this first startup your RDBMS will create all the datafiles at <host mount point> directory and unpack and install Scotas OLS, you will see some like this:
+**Important**: unlike Oracle official Docker image the script first run requires _**ORACLE_PWD**_ argument, it doesn’t work with random generated password. During this first startup your RDBMS will create all the datafiles at /opt/oracle/oradata container directory and unpack and install Scotas OLS, you will see some like this:
 > OLS Installed OK….
 
 > DATABASE IS READY TO USE!
