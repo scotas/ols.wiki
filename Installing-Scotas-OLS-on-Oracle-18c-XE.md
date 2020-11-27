@@ -17,7 +17,7 @@ remote: Total 39 (delta 14), reused 32 (delta 10), pack-reused 0
 Unpacking objects: 100% (39/39), done.
 Checking connectivity… done.
 $ cd docker-images
-$ ./run-ols-r4.sh
+$ ./run-ols-xe.sh
 ```
 **Important**: unlike Oracle official Docker image script first run requires ORACLE_PWD argument, it doesn’t work with random generated password. During this first startup your RDBMS will create all the datafiles at <host mount point> directory and unpack and install Scotas OLS, you will see some like this:
 > OLS Installed OK….
