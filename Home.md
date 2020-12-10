@@ -5,6 +5,7 @@ Welcome to the Scotas OLS wiki!
 Install instructions
 - [Installing on Oracle 19c EE](Installing-Scotas-OLS-on-Oracle-19cR3)
 - [Installing on Oracle 18c XE](Installing-Scotas-OLS-on-Oracle-18c-XE)
+- [Test Transparent Data Encryption on Scotas’s OLS](Test-Transparent-Data-Encryption-on-Scotas’s-OLS)
 
 [Apache Solr tutorial in a relational way](Apache-Solr-tutorial-in-a-relational-way)
 
