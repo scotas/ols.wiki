@@ -40,7 +40,7 @@ SQL> INSERT INTO tde_test (id, data) VALUES (1, 'This is a secret!');
 SQL> commit;
 SQL> CREATE index tde_idx on tde_test(id)
                indextype is Lucene.SolrIndex
-               parameters('LogLevel:INFO;IncludeMasterColumn:false;ExtraCols:data "text";HighlightColumn:text');
+               parameters('LogLevel:INFO;IncludeMasterColumn:false;ExtraCols:data "title";HighlightColumn:title');
 SQL> SELECT count(*) from tde_test where scontains(id,'secret')>0;
      COUNT(*)
      ————
@@ -92,7 +92,7 @@ ID  DATA
 1 This is a secret!
 SQL> create index tde_idx on tde_test(id)
                indextype is Lucene.SolrIndex
-               parameters('PopulateIndex:false;LogLevel:INFO;IncludeMasterColumn:false;ExtraCols:data "text";HighlightColumn:text');
+               parameters('PopulateIndex:false;LogLevel:INFO;IncludeMasterColumn:false;ExtraCols:data "title";HighlightColumn:title');
 SQL> select count(*) from tde_test where scontains(id,'secret')>0;
 COUNT(*)
 ———
@@ -108,9 +108,26 @@ SQL> select count(*) from tde_test where scontains(id,'secret')>0;
 COUNT(*)
 ———
 1
-SQL> select sscore(1),shighlight(1) from tde_test where scontains(id,'secret','score desc',1)>0;
+SQL> select /*+ DOMAIN_INDEX_SORT */ sscore(1),shighlight(1) from tde_test where scontains(id,'title:secret','score desc',1)>0;
 SSCORE(1)  SHIGHLIGHT(1)
 ———        —————————-—————————————————-
 .306852818 This is a <em>secret</em>!
 ```
+
+* Now connect again and verify that sensitive text are not visible on the table information and the index structures
+
+```console
+SQL> conn / as sysdba
+SQL> ALTER SYSTEM FLUSH BUFFER_CACHE;
+System altered.
+```
+
+* Now grep utility can’t find any matches on the complete text or part of them (keywords)
+
+```console
+SQL> !grep "This is a secret" /opt/oracle/oradata/ORCLCDB/ORCLPDB1/test01.dbf
+SQL> !grep "secret" /opt/oracle/oradata/ORCLCDB/ORCLPDB1/test01.dbf
+```
+
+* _**Conclusion**_: All sensitive data will never be exposed on Solr/Lucene and your application is complaint against Health Insurance Portability and Accountability Act (HIPAA) and Payment Card Industry (PCI) data security standards.
 
