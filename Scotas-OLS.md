@@ -8,7 +8,8 @@ implementation of the market standard solution Solr/Lucene inside Oracle Engine 
 - Applications requiring no delay between data changes and a positive hit.
 - Near Real Time update/insert, Real Time deletes.
 - On-Line index/rebuild, Parallel index/rebuild.
-Architecture diagram
+
+# Architecture diagram
 <img width="500" height="306" alt="grafico2" src="https://github.com/user-attachments/assets/a94621af-8925-42a5-adcc-9be42197ec2c" />
 
 See [Scotas OLS WhitePaper](https://github.com/user-attachments/files/32104422/scotas-ols-wp.pdf)
