@@ -3,6 +3,7 @@ Welcome to the Scotas OLS wiki!
 [What is Scotas OLS](Scotas-OLS)
 
 Install instructions
+- [Installing on Oracle 21c/23ai/26ai EE](Installing-on-Oracle-21c,-23ai-and-26ai)
 - [Installing on Oracle 19c EE](Installing-Scotas-OLS-on-Oracle-19cR3)
 - [Installing on Oracle 18c XE](Installing-Scotas-OLS-on-Oracle-18c-XE)
 - [Test Transparent Data Encryption on Scotas’s OLS](Test-Transparent-Data-Encryption-on-Scotas’s-OLS)
