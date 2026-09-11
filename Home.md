@@ -1,5 +1,7 @@
 Welcome to the Scotas OLS wiki!
+
 <img width="263" height="67" alt="logo" src="https://github.com/user-attachments/assets/2ecfbe3e-d25e-4d0c-928b-89347862fd9b" />
+
 [What is Scotas OLS](Scotas-OLS)
 
 Install instructions
