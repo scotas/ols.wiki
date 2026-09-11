@@ -10,4 +10,4 @@ Near Real Time update/insert, Real Time deletes.
 On-Line index/rebuild, Parallel index/rebuild.
 ![Scotas OLS Diagram](https://www.scotas.com/images/grafico2.png)
 
-See [Scotas OLS WhitePaper](https://www.scotas.com/download/scotas-ols-wp.pdf)
+See [Scotas OLS WhitePaper](https://github.com/user-attachments/files/32104422/scotas-ols-wp.pdf)
