@@ -1,4 +1,4 @@
-We uploaded to [GitHub](https://github.com/scotas/docker-images) an official script for installing Scotas OLS [2.0.5](https://github.com/scotas/docker-images/tree/master/ols-scripts-r6) (RDBMS 26ai)
+We uploaded to [GitHub](https://github.com/scotas/docker-images) an official script for installing Scotas OLS [2.0.6](https://github.com/scotas/docker-images/tree/master/ols-scripts-r6) (RDBMS 26ai)
 The script requires Oracle 26ai Free full image built by Gerald Venzl.
 
 ```console
