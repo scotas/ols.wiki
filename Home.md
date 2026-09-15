@@ -46,3 +46,5 @@ Notes:
 - Solr: Apache Solr stand-alone
 
 [An Architecture for Providing Near Real Time Data Synchronization](https://github.com/user-attachments/files/32258920/An.Architecture.for.Providing.Near.Real.Time.Data.Synchronization_v1.3.pdf)
+
+[OLS-UserGuide v1.1.0.pdf](https://github.com/user-attachments/files/32259971/OLS-UserGuide.v1.1.0.pdf)
